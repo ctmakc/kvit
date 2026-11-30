@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/config.ts","./src/main.tsx","./src/components/Banner.tsx","./src/components/QR.tsx","./src/components/Ticket.tsx","./src/components/WalletProvider.tsx","./src/lib/bch.ts","./src/lib/book.ts","./src/lib/chain.ts","./src/lib/wallet.ts","./src/pages/Create.tsx","./src/pages/Pay.tsx","./src/pages/Tickets.tsx"],"version":"5.9.3"}
